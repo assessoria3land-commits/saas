@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer base {
+  :root {
+    /* #111828 - Main Background */
+    --background: 222 39% 11%;
+    --foreground: 210 40% 98%;
+
+    /* #1f2937 - Card Background (Gray-800) */
+    --card: 217 19% 27%;
+    --card-foreground: 210 40% 98%;
+ 
+    /* #1f2937 - Popover */
+    --popover: 217 19% 27%;
+    --popover-foreground: 210 40% 98%;
+ 
+    /* Blue-600 */
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+ 
+    /* Gray-800 */
+    --secondary: 217 19% 27%;
+    --secondary-foreground: 210 40% 98%;
+ 
+    /* Gray-800 */
+    --muted: 217 19% 27%;
+    --muted-foreground: 215 20.2% 65.1%;
+ 
+    /* Gray-800 */
+    --accent: 217 19% 27%;
+    --accent-foreground: 210 40% 98%;
+ 
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+ 
+    /* Gray-700/800 border */
+    --border: 217 19% 27%;
+    --input: 217 19% 27%;
+    --ring: 224.3 76.3% 48%;
+ 
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

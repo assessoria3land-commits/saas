@@ -1,0 +1,2 @@
+## Pages
+- [Prompt Generator - MedContent](/): Gere prompts de imagem para redes sociais com inteligência artificial para médicos, psicólogos e dentistas.
